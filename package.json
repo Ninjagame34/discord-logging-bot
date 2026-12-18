@@ -1,0 +1,17 @@
+{
+  "name": "ninja-34-logs-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ninja 34 Logs Bot with a Discord sign-in dashboard and configurable activity logging.",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "discord.js": "^14.27.0",
+    "dotenv": "^16.4.7"
+  }
+}
